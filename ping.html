@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ping · CPIT475 Wi-Fi Survey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><img src="logo.jpg" alt="FCIT, King Abdulaziz University"></a>
+  <b>CPIT475 Research Project</b>
+  <nav class="nav"><a href="index.html">Home</a><a href="method.html">Method</a><a href="results.html">Results</a><a href="ping.html" aria-current="page">Ping</a><a href="literature.html">Literature</a><a href="conclusion.html">Conclusion</a><a href="references.html">References</a><a href="appendix.html">Appendix</a><a href="team.html">Team</a></nav>
+</div></header>
+<main>
+<section class="band" id="ping"><div class="wrap cols">
+  <div>
+    <h2>Ping stayed reliable, but did not follow the signal</h2>
+    <p>All four runs received 20 of 20 packets. The fastest reply was about 3 ms everywhere. Mean and maximum times were highest at 1 m and lowest at 8 m, the opposite of the RSSI pattern. Each run had a few long delays, which pull the mean up.</p>
+    <p>With one run per spot, these results are exploratory. They do not show that ping improves with distance, or that RSSI predicts ping here. An earlier 5 m run that pinged the laptop's own address (0.249 ms) was excluded.</p>
+  </div>
+  <div class="card">
+    <h3>Round-trip time: min to max, with mean</h3>
+    <div id="pings"></div>
+    <div class="paxis"><div></div><div><span>0 ms</span><span>100</span><span>200 ms</span></div><div></div></div>
+  </div>
+</div></section>
+
+</main>
+<nav class="pager" aria-label="Page navigation"><a href="results.html"><small>← Previous</small>Results</a><a class="nx" href="literature.html"><small>Next →</small>Literature</a></nav>
+<footer><div class="wrap">CPIT475 Research Project · Faculty of Computing and Information Technology, King Abdulaziz University · Measurements from one indoor test; values as recorded in the students' screenshots.</div></footer>
+<script src="site.js"></script>
+</body>
+</html>

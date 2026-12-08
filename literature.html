@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Literature · CPIT475 Wi-Fi Survey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><img src="logo.jpg" alt="FCIT, King Abdulaziz University"></a>
+  <b>CPIT475 Research Project</b>
+  <nav class="nav"><a href="index.html">Home</a><a href="method.html">Method</a><a href="results.html">Results</a><a href="ping.html">Ping</a><a href="literature.html" aria-current="page">Literature</a><a href="conclusion.html">Conclusion</a><a href="references.html">References</a><a href="appendix.html">Appendix</a><a href="team.html">Team</a></nav>
+</div></header>
+<main>
+<section class="band" id="literature"><div class="wrap">
+  <h2>Five theses frame the study</h2>
+  <p>The review covers five university theses. Tummala (2005) and Oladimeji (2023) were read in full. The two UiTM theses were checked from their records and preview pages. Keskintas (2025) could not be opened, because the repository blocks automated access.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Thesis</th><th>Level and university</th><th>Technology</th><th>What it did</th><th>Use for this project</th></tr></thead>
+    <tbody id="lit"></tbody>
+  </table></div>
+  <div class="cols" style="margin-top:28px">
+    <div>
+      <h3>Research gap</h3>
+      <p>None of the theses that could be checked measures a 5 GHz 802.11ac link using both repeated RSSI readings and local-router ping at the same spots, with only tools built into a laptop. This project is a small local extension and partial replication. It does not claim to be the first to study distance and walls: Jaafar (2015) already did.</p>
+    </div>
+    <div>
+      <h3>How the results compare</h3>
+      <p>The direction agrees with the literature: loss rises with distance (Tummala, 2005), and blocked paths add loss (Oladimeji, 2023). The frequencies differ (2.4 GHz, 28 and 38 GHz versus 5 GHz here), so only the direction is compared, not the sizes. Tummala also found a 3 to 4 dB spread at fixed distances, similar to the 4.77 dB spread seen at 3 m.</p>
+    </div>
+  </div>
+</div></section>
+
+</main>
+<nav class="pager" aria-label="Page navigation"><a href="ping.html"><small>← Previous</small>Ping</a><a class="nx" href="conclusion.html"><small>Next →</small>Conclusion</a></nav>
+<footer><div class="wrap">CPIT475 Research Project · Faculty of Computing and Information Technology, King Abdulaziz University · Measurements from one indoor test; values as recorded in the students' screenshots.</div></footer>
+<script src="site.js"></script>
+</body>
+</html>

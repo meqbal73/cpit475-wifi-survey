@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Method · CPIT475 Wi-Fi Survey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><img src="logo.jpg" alt="FCIT, King Abdulaziz University"></a>
+  <b>CPIT475 Research Project</b>
+  <nav class="nav"><a href="index.html">Home</a><a href="method.html" aria-current="page">Method</a><a href="results.html">Results</a><a href="ping.html">Ping</a><a href="literature.html">Literature</a><a href="conclusion.html">Conclusion</a><a href="references.html">References</a><a href="appendix.html">Appendix</a><a href="team.html">Team</a></nav>
+</div></header>
+<main>
+<section class="band" id="method"><div class="wrap cols">
+  <div>
+    <h2>The question and how it was measured</h2>
+    <p><strong>Research question:</strong> how do distance and indoor wall obstructions affect Wi-Fi received signal strength and ping response to the router in the measured indoor setting?</p>
+    <h3>Objectives</h3>
+    <ol>
+      <li>Measure Wi-Fi RSSI at different distances and wall conditions.</li>
+      <li>Compare five RSSI readings per condition using the mean.</li>
+      <li>Record local-router ping results at the same four conditions.</li>
+      <li>Explain what the design can and cannot establish about distance and obstacles.</li>
+    </ol>
+    <h3>Procedure</h3>
+    <ol>
+      <li>Connect the Mac laptop to Access Point A on the 5 GHz network.</li>
+      <li>At each spot, read RSSI from the macOS Wi-Fi details five times and screenshot each reading.</li>
+      <li>Run <code>ping -c 20</code> to the local router from Terminal and screenshot the summary.</li>
+      <li>Repeat at 1 m and 3 m (no wall), 5 m (one wall) and 8 m (two walls).</li>
+      <li>Check every value against its screenshot, then compute the mean and standard deviation.</li>
+    </ol>
+  </div>
+  <div class="card">
+    <h3>Test setup</h3>
+    <dl class="facts">
+      <dt>Device</dt><dd>Mac laptop (macOS)</dd>
+      <dt>Router</dt><dd>Access Point A (model not recorded)</dd>
+      <dt>Band</dt><dd>5 GHz, channel 40, 80 MHz</dd>
+      <dt>Standard</dt><dd>802.11ac</dd>
+      <dt>RSSI</dt><dd>5 readings per spot</dd>
+      <dt>Ping</dt><dd>1 run of 20 packets per spot</dd>
+      <dt>Noise floor</dt><dd>about −97 to −98 dBm</dd>
+    </dl>
+    <h3 style="margin-top:20px">Reading RSSI</h3>
+    <p style="font-size:15px">RSSI is the signal power the laptop receives, in dBm. The numbers are negative: closer to zero is stronger. Each 3 dB is about half the power, so −71.6 dBm is about 19,000 times weaker than −28.8 dBm.</p>
+    <div class="meter" id="meter"></div>
+    <div class="zones"><span>Weak</span><span>Fair</span><span>Good</span><span>Excellent</span></div>
+    <p style="font-size:13px;color:var(--soft);margin-top:8px">Zones are a common rule of thumb (−50, −67 and −80 dBm), not a standard.</p>
+  </div>
+</div></section>
+
+</main>
+<nav class="pager" aria-label="Page navigation"><a href="index.html"><small>← Previous</small>Home</a><a class="nx" href="results.html"><small>Next →</small>Results</a></nav>
+<footer><div class="wrap">CPIT475 Research Project · Faculty of Computing and Information Technology, King Abdulaziz University · Measurements from one indoor test; values as recorded in the students' screenshots.</div></footer>
+<script src="site.js"></script>
+</body>
+</html>

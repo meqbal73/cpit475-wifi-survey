@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Results · CPIT475 Wi-Fi Survey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><img src="logo.jpg" alt="FCIT, King Abdulaziz University"></a>
+  <b>CPIT475 Research Project</b>
+  <nav class="nav"><a href="index.html">Home</a><a href="method.html">Method</a><a href="results.html" aria-current="page">Results</a><a href="ping.html">Ping</a><a href="literature.html">Literature</a><a href="conclusion.html">Conclusion</a><a href="references.html">References</a><a href="appendix.html">Appendix</a><a href="team.html">Team</a></nav>
+</div></header>
+<main>
+<section class="band alt" id="results"><div class="wrap">
+  <h2>Every step farther, or behind another wall, weakened the signal</h2>
+  <p>Each dot is one reading; the pink line is the mean. The biggest drop, 19.6 dB, came between 5 m and 8 m, where the second wall was added.</p>
+  <div class="fig" id="strip" style="min-height:300px" role="img" aria-label="Dot plot of five RSSI readings at each of the four spots, with means."><svg id="stripsvg"></svg></div>
+  <div class="scroll" style="margin-top:20px"><table class="stack">
+    <thead><tr><th>Spot</th><th>Line of sight</th><th>Readings (dBm)</th><th class="r">Mean (dBm)</th><th class="r">SD (dB)</th><th class="r">Change (dB)</th></tr></thead>
+    <tbody id="rtab"></tbody>
+  </table></div>
+  <p class="note" style="margin-top:18px"><strong>Why the two causes can't be separated.</strong> After 3 m, distance and the number of walls increased together. The study shows that farther, more blocked spots were weaker, but not how much of each drop came from distance and how much from the walls.</p>
+</div></section>
+
+</main>
+<nav class="pager" aria-label="Page navigation"><a href="method.html"><small>← Previous</small>Method</a><a class="nx" href="ping.html"><small>Next →</small>Ping</a></nav>
+<footer><div class="wrap">CPIT475 Research Project · Faculty of Computing and Information Technology, King Abdulaziz University · Measurements from one indoor test; values as recorded in the students' screenshots.</div></footer>
+<script src="site.js"></script>
+</body>
+</html>
